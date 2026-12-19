@@ -12,6 +12,11 @@ dist
 dist-ssr
 *.local
 
+# Generated note pages (source: src/notes + src/templates)
+/notes/
+/fa/
+/os/
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json

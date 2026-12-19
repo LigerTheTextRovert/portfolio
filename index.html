@@ -2,354 +2,378 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <script>document.documentElement.classList.add('js');</script>
+    <script>
+      document.documentElement.classList.add('js');
+    </script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Abolfazl Samarghandi — Backend / Systems Engineer</title>
-    <meta name="description" content="Backend and systems engineer building with Go, TypeScript, PostgreSQL and Redis." />
+    <title>Abolfazl Samarghandi — Backend &amp; Systems Engineer</title>
+    <meta
+      name="description"
+      content="Backend and systems engineer working in Go and TypeScript. Data models, distributed systems and the quiet parts of software that stay boring under load."
+    />
+    <meta name="theme-color" content="#12130f" />
+    <meta
+      property="og:title"
+      content="Abolfazl Samarghandi — Backend &amp; Systems Engineer"
+    />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:description"
+      content="Backend and systems engineer working in Go and TypeScript. Data models, distributed systems and the quiet parts of software."
+    />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>▸</text></svg>" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:ital,wght@0,400;0,500;0,600;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%2316150F'/%3E%3Ctext x='50' y='70' text-anchor='middle' font-family='Georgia,serif' font-size='58' fill='%23F3EFE6'%3EA%3C/text%3E%3C/svg%3E"
+    />
   </head>
-  <body>
+  <body id="top">
+    <a class="skip" href="#main">Skip to content</a>
 
-    <!-- Scroll Progress -->
-    <div class="scroll-progress" id="scrollProgress"></div>
-
-    <!-- Header -->
-    <header class="header">
-      <div class="nav">
-        <a href="#" class="nav__brand">
-          <span class="nav__brand-mark">AS</span>
-          <span class="nav__brand-name">Abolfazl</span>
+    <header class="masthead" id="masthead">
+      <div class="wrap masthead__inner">
+        <a class="brand" href="#top">
+          <span class="brand__mark" aria-hidden="true">AS</span>
+          <span class="brand__name">Abolfazl Samarghandi</span>
         </a>
-        <nav class="nav__links">
-          <span class="nav__indicator" id="navIndicator" aria-hidden="true"></span>
-          <a href="#work" class="nav__link nav__link--active" data-nav>Work</a>
-          <a href="#about" class="nav__link" data-nav>About</a>
-          <a href="#notes" class="nav__link" data-nav>Notes</a>
+        <nav class="nav" aria-label="Primary">
+          <a href="#work" class="nav__link" data-nav>[work]</a>
+          <a href="#notes" class="nav__link" data-nav>[notes]</a>
+          <a href="#about" class="nav__link" data-nav>[about]</a>
+          <a href="#contact" class="nav__link" data-nav>[contact]</a>
         </nav>
-        <a href="https://github.com/LigerTheTextRovert" class="nav__cta" target="_blank" rel="noopener">
-          <svg class="nav__cta-icon" viewBox="0 0 16 16" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
-          <span class="nav__cta-label">GitHub</span>
-        </a>
       </div>
     </header>
 
-    <!-- Hero -->
-    <section class="hero">
-      <div class="aurora" aria-hidden="true">
-        <div class="aurora__layer"></div>
-      </div>
-      <div class="hero__content container">
-        <p class="hero__label" data-hero data-text="Backend / Systems Engineer">Backend / Systems Engineer</p>
-        <h1 class="hero__title" data-hero>I build backend systems with Go, TypeScript and PostgreSQL.</h1>
-        <p class="hero__description" data-hero>Focused on infrastructure, distributed systems, and the engineering behind reliable software.</p>
-        <div class="hero__actions" data-hero>
-          <a href="#work" class="btn btn--primary">
-            View Work <span class="btn__arrow">→</span>
+    <main id="main">
+      <section class="hero" id="hero" aria-labelledby="hero-title">
+        <pre class="hero__ascii" id="hero-ascii" aria-hidden="true"></pre>
+        <div class="hero__scrim" aria-hidden="true"></div>
+
+        <div class="wrap hero__wrap">
+          <div class="hero__body">
+            <h1 class="hero__title" id="hero-title" data-hero>
+              Abolfazl Samarghandi
+            </h1>
+            <p class="hero__lede" data-hero>I tend to look one layer deeper.</p>
+            <nav class="hero__links" aria-label="Social links" data-hero>
+              <a
+                class="hero__link"
+                href="https://github.com/LigerTheTextRovert"
+                target="_blank"
+                rel="noopener"
+                >[Github]</a
+              >
+              <a class="hero__link" href="mailto:samarghandi.dev@gmail.com"
+                >[Email]</a
+              >
+              <a
+                class="hero__link"
+                href="https://www.linkedin.com/in/abolfazl-samarghandi"
+                target="_blank"
+                rel="noopener"
+                >[Linkedin]</a
+              >
+              <a
+                class="hero__link"
+                href="https://x.com/Samarghandi_"
+                target="_blank"
+                rel="noopener"
+                >[X]</a
+              >
+            </nav>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="work" aria-labelledby="work-title">
+        <div class="wrap">
+          <header class="section__head">
+            <h2 class="label" id="work-title">Selected work</h2>
+            <p class="label label--dim">A short selection</p>
+          </header>
+
+          <div class="projects">
+            <article class="project">
+              <span class="project__index" aria-hidden="true">01</span>
+              <div class="project__body">
+                <div class="project__head">
+                  <h3 class="project__title">
+                    <a
+                      href="https://github.com/LigerTheTextRovert/nexus"
+                      target="_blank"
+                      rel="noopener"
+                      >Nexus</a
+                    >
+                  </h3>
+                  <span class="project__kind">API gateway</span>
+                </div>
+                <p class="project__desc">
+                  Configurable gateway with routing, load balancing, rate
+                  limiting, timeouts, and structured logs. A study in proxy
+                  architecture and infrastructure-level Go.
+                </p>
+                <div class="project__foot">
+                  <p class="project__meta">Go · chi · net/http — 2026</p>
+                  <div class="project__links">
+                    <a
+                      class="bracket-link"
+                      href="https://github.com/LigerTheTextRovert/nexus"
+                      target="_blank"
+                      rel="noopener"
+                      >[ github ]</a
+                    >
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="project">
+              <span class="project__index" aria-hidden="true">02</span>
+              <div class="project__body">
+                <div class="project__head">
+                  <h3 class="project__title">
+                    <a
+                      href="https://github.com/LigerTheTextRovert"
+                      target="_blank"
+                      rel="noopener"
+                      >Tenantory</a
+                    >
+                  </h3>
+                  <span class="project__kind">Multi-tenant inventory</span>
+                </div>
+                <p class="project__desc">
+                  Inventory and catalog backend with authentication, RBAC,
+                  caching, and background jobs. Built around isolation, locking,
+                  and observability rather than a CRUD layer.
+                </p>
+                <div class="project__foot">
+                  <p class="project__meta">
+                    NestJS · PostgreSQL · Redis · BullMQ — 2026
+                  </p>
+                  <div class="project__links">
+                    <a
+                      class="bracket-link"
+                      href="https://github.com/LigerTheTextRovert"
+                      target="_blank"
+                      rel="noopener"
+                      >[ github ]</a
+                    >
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="project">
+              <span class="project__index" aria-hidden="true">03</span>
+              <div class="project__body">
+                <div class="project__head">
+                  <h3 class="project__title">
+                    <a
+                      href="https://github.com/LigerTheTextRovert"
+                      target="_blank"
+                      rel="noopener"
+                      >HaamCall</a
+                    >
+                  </h3>
+                  <span class="project__kind">Real-time video</span>
+                </div>
+                <p class="project__desc">
+                  Conferencing platform serving 200+ active users on LiveKit's
+                  SFU architecture — audio, video, screen sharing, participant
+                  management, chat, and file transfer.
+                </p>
+                <div class="project__foot">
+                  <p class="project__meta">
+                    React · TypeScript · LiveKit — 2025
+                  </p>
+                  <div class="project__links">
+                    <a
+                      class="bracket-link"
+                      href="https://github.com/LigerTheTextRovert"
+                      target="_blank"
+                      rel="noopener"
+                      >[ github ]</a
+                    >
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="notes" aria-labelledby="notes-title">
+        <div class="wrap">
+          <header class="section__head">
+            <h2 class="label" id="notes-title">Notes</h2>
+            <p class="label label--dim">Working through things in public</p>
+          </header>
+
+          <a class="book-card" href="/notes/ddia/">
+            <div class="book-cover" aria-hidden="true">
+              <span class="book-cover__band"></span>
+              <span class="book-cover__top">DDIA · 1ST ED.</span>
+              <img
+                class="book-cover__img"
+                src="/ddia-boar.png"
+                alt=""
+                width="680"
+                height="444"
+                loading="lazy"
+                decoding="async"
+              />
+              <span class="book-cover__bottom">DATA-INTENSIVE SYSTEMS</span>
+            </div>
+
+            <div class="book-card__body">
+              <p class="book-card__eyebrow">01 · Book notes</p>
+              <h3 class="book-card__title">Designing Data-Intensive Applications</h3>
+              <p class="book-card__author">Martin Kleppmann</p>
+              <p class="book-card__desc">
+                Chapter-by-chapter notes on the fundamentals behind reliable,
+                scalable, and maintainable data systems — storage engines,
+                replication, transactions, and consensus.
+              </p>
+              <div class="book-card__foot">
+                <span class="book-card__meta">3 parts · 12 chapters — in progress</span>
+                <span class="bracket-link">[ open notes ]</span>
+              </div>
+            </div>
           </a>
-          <a href="https://github.com/LigerTheTextRovert" class="btn btn--secondary" target="_blank" rel="noopener">
-            GitHub <span class="btn__arrow">→</span>
+
+          <div class="entries">
+            <!-- notes-list -->
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="about" aria-labelledby="about-title">
+        <div class="wrap">
+          <header class="section__head" data-reveal>
+            <h2 class="label" id="about-title">About</h2>
+          </header>
+
+          <div class="about">
+            <div class="about__prose" data-reveal>
+              <p class="about__lead">
+                I'm a computer engineering student who ended up caring most
+                about what sits behind the interface.
+              </p>
+              <p>
+                Most of my time goes into backend work: shaping schemas,
+                designing APIs that don't lie to their clients, and reasoning
+                about the ways a system can fail once it's under load. I like
+                problems where the answer is a design decision rather than a
+                library.
+              </p>
+              <p>
+                Right now I'm going deeper into database internals, system
+                design and observability — the topics that make a service easier
+                to operate than it was to build.
+              </p>
+              <p class="about__quote">
+                Software should be boring where it counts.
+              </p>
+            </div>
+
+            <aside class="about__side" data-reveal>
+              <div class="side-block">
+                <h3 class="label">Currently</h3>
+                <ul class="plain-list">
+                  <li>Database internals</li>
+                  <li>Distributed consensus</li>
+                  <li>Cloud infrastructure</li>
+                  <li>Load testing with k6</li>
+                  <li>Observability for Go services</li>
+                </ul>
+              </div>
+
+              <div class="side-block">
+                <h3 class="label">Toolkit</h3>
+                <dl class="toolkit">
+                  <div class="toolkit__row">
+                    <dt>Languages</dt>
+                    <dd>Go, TypeScript, SQL</dd>
+                  </div>
+                  <div class="toolkit__row">
+                    <dt>Data</dt>
+                    <dd>PostgreSQL, Redis, TypeORM</dd>
+                  </div>
+                  <div class="toolkit__row">
+                    <dt>Systems</dt>
+                    <dd>Docker, Linux, Nginx, CI</dd>
+                  </div>
+                  <div class="toolkit__row">
+                    <dt>Interfaces</dt>
+                    <dd>REST, JWT &amp; RBAC, WebSockets</dd>
+                  </div>
+                </dl>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="section contact"
+        id="contact"
+        aria-labelledby="contact-title"
+      >
+        <div class="wrap">
+          <h2 class="contact__title" id="contact-title" data-reveal>
+            Say hello — <em>I read everything.</em>
+          </h2>
+          <a
+            class="contact__mail"
+            href="mailto:samarghandi.dev@gmail.com"
+            data-reveal
+          >
+            samarghandi.dev@gmail.com
           </a>
+          <ul class="contact__links" data-reveal>
+            <li>
+              <a
+                class="link link--quiet"
+                href="https://github.com/LigerTheTextRovert"
+                target="_blank"
+                rel="noopener"
+                >GitHub</a
+              >
+            </li>
+            <li>
+              <a
+                class="link link--quiet"
+                href="https://t.me/LigerTheTextRovert"
+                target="_blank"
+                rel="noopener"
+                >Telegram</a
+              >
+            </li>
+            <li>
+              <a
+                class="link link--quiet"
+                href="/cv_v6.pdf"
+                target="_blank"
+                rel="noopener"
+                >CV</a
+              >
+            </li>
+          </ul>
         </div>
-      </div>
-      <div class="hero__scroll" aria-hidden="true">
-        <span class="hero__scroll-line"></span>
-        <span class="hero__scroll-text">scroll</span>
-      </div>
-    </section>
+      </section>
+    </main>
 
-    <!-- Skills Marquee -->
-    <section class="marquee" aria-hidden="true">
-      <div class="marquee__row">
-        <div class="marquee__track">
-          <span class="marquee__item">Go</span><span class="marquee__sep">/</span>
-          <span class="marquee__item">TypeScript</span><span class="marquee__sep">/</span>
-          <span class="marquee__item">PostgreSQL</span><span class="marquee__sep">/</span>
-          <span class="marquee__item">Redis</span><span class="marquee__sep">/</span>
-          <span class="marquee__item">NestJS</span><span class="marquee__sep">/</span>
-          <span class="marquee__item">Docker</span><span class="marquee__sep">/</span>
-          <span class="marquee__item">Linux</span><span class="marquee__sep">/</span>
-          <span class="marquee__item">REST APIs</span><span class="marquee__sep">/</span>
-          <span class="marquee__item">TypeORM</span><span class="marquee__sep">/</span>
-          <span class="marquee__item">GitHub Actions</span><span class="marquee__sep">/</span>
-          <span class="marquee__item">Go</span><span class="marquee__sep">/</span>
-          <span class="marquee__item">TypeScript</span><span class="marquee__sep">/</span>
-          <span class="marquee__item">PostgreSQL</span><span class="marquee__sep">/</span>
-          <span class="marquee__item">Redis</span><span class="marquee__sep">/</span>
-          <span class="marquee__item">NestJS</span><span class="marquee__sep">/</span>
-          <span class="marquee__item">Docker</span><span class="marquee__sep">/</span>
-          <span class="marquee__item">Linux</span><span class="marquee__sep">/</span>
-          <span class="marquee__item">REST APIs</span><span class="marquee__sep">/</span>
-          <span class="marquee__item">TypeORM</span><span class="marquee__sep">/</span>
-          <span class="marquee__item">GitHub Actions</span><span class="marquee__sep">/</span>
-        </div>
-      </div>
-      <div class="marquee__row marquee__row--reverse">
-        <div class="marquee__track">
-          <span class="marquee__item">API Design</span><span class="marquee__sep">/</span>
-          <span class="marquee__item">Reverse Proxy</span><span class="marquee__sep">/</span>
-          <span class="marquee__item">Load Balancing</span><span class="marquee__sep">/</span>
-          <span class="marquee__item">Rate Limiting</span><span class="marquee__sep">/</span>
-          <span class="marquee__item">JWT / RBAC</span><span class="marquee__sep">/</span>
-          <span class="marquee__item">Cache-Aside</span><span class="marquee__sep">/</span>
-          <span class="marquee__item">Multi-Tenancy</span><span class="marquee__sep">/</span>
-          <span class="marquee__item">Optimistic Locking</span><span class="marquee__sep">/</span>
-          <span class="marquee__item">Concurrency</span><span class="marquee__sep">/</span>
-          <span class="marquee__item">Observability</span><span class="marquee__sep">/</span>
-          <span class="marquee__item">API Design</span><span class="marquee__sep">/</span>
-          <span class="marquee__item">Reverse Proxy</span><span class="marquee__sep">/</span>
-          <span class="marquee__item">Load Balancing</span><span class="marquee__sep">/</span>
-          <span class="marquee__item">Rate Limiting</span><span class="marquee__sep">/</span>
-          <span class="marquee__item">JWT / RBAC</span><span class="marquee__sep">/</span>
-          <span class="marquee__item">Cache-Aside</span><span class="marquee__sep">/</span>
-          <span class="marquee__item">Multi-Tenancy</span><span class="marquee__sep">/</span>
-          <span class="marquee__item">Optimistic Locking</span><span class="marquee__sep">/</span>
-          <span class="marquee__item">Concurrency</span><span class="marquee__sep">/</span>
-          <span class="marquee__item">Observability</span><span class="marquee__sep">/</span>
-        </div>
-      </div>
-    </section>
-
-    <!-- Work -->
-    <section id="work" class="section container">
-      <div class="section__header reveal">
-        <p class="section__label">Selected Work</p>
-        <h2 class="section__title">Projects</h2>
-      </div>
-
-      <div class="projects">
-
-        <!-- Nexus -->
-        <article class="project reveal">
-          <div class="project__meta">
-            <span class="project__number">01</span>
-            <h3 class="project__name">Nexus</h3>
-            <p class="project__category">API Gateway</p>
-            <div class="project__tech">
-              <span class="project__tech-tag">Go</span>
-              <span class="project__tech-tag">chi</span>
-              <span class="project__tech-tag">net/http</span>
-              <span class="project__tech-tag">reverse proxy</span>
-              <span class="project__tech-tag">YAML</span>
-            </div>
-            <p class="project__description">
-              A configurable API gateway with routing, load balancing,
-              rate limiting, timeouts and structured logging.
-              Built as a study in proxy architecture and
-              infrastructure-level Go.
-            </p>
-            <a href="https://github.com/LigerTheTextRovert/nexus" class="project__link" target="_blank" rel="noopener">
-              View Source <span class="btn__arrow">→</span>
-            </a>
-          </div>
-          <div class="project__diagram">
-            <pre>
-       ┌──────────────┐
-       │    CLIENT    │
-       └──────┬───────┘
-              │
-       ┌──────▼───────┐
-       │    NEXUS     │
-       │  ┌────────┐  │
-       │  │ ROUTER │  │
-       │  └───┬────┘  │
-       └──────┼───────┘
-          ┌───┴───┐
-          ▼       ▼
-       ┌─────┐ ┌─────┐
-       │API A│ │API B│
-       └─────┘ └─────┘</pre>
-          </div>
-        </article>
-
-        <!-- Tenantory -->
-        <article class="project reveal">
-          <div class="project__meta">
-            <span class="project__number">02</span>
-            <h3 class="project__name">Tenantory</h3>
-            <p class="project__category">Multi-Tenant Inventory System</p>
-            <div class="project__tech">
-              <span class="project__tech-tag">NestJS</span>
-              <span class="project__tech-tag">PostgreSQL</span>
-              <span class="project__tech-tag">Redis</span>
-              <span class="project__tech-tag">BullMQ</span>
-              <span class="project__tech-tag">Docker</span>
-              <span class="project__tech-tag">TypeORM</span>
-            </div>
-            <p class="project__description">
-              A multi-tenant inventory and catalog backend with
-              authentication, RBAC, caching, background job processing
-              and observability. Designed as a system, not just
-              a CRUD API.
-            </p>
-            <a href="#" class="project__link" target="_blank" rel="noopener">
-              View Source <span class="btn__arrow">→</span>
-            </a>
-          </div>
-          <div class="project__diagram">
-            <pre>
-       ┌──────────┐
-       │  CLIENT  │
-       └────┬─────┘
-            │
-       ┌────▼─────┐   ┌─────────┐
-       │  AUTH    ├──►│  REDIS  │
-       │  GUARD   │   │ (cache) │
-       └────┬─────┘   └─────────┘
-            │
-       ┌────▼─────┐   ┌──────────┐
-       │  TENANT  ├──►│ POSTGRES │
-       │  ROUTER  │   │ (multi-) │
-       └────┬─────┘   │  tenant  │
-            │          └──────────┘
-       ┌────▼─────┐
-       │ BULLMQ   │
-       │ WORKER   │
-       └──────────┘</pre>
-          </div>
-        </article>
-
-        <!-- HaamCall -->
-        <article class="project reveal">
-          <div class="project__meta">
-            <span class="project__number">03</span>
-            <h3 class="project__name">HaamCall</h3>
-            <p class="project__category">Real-Time Video Platform</p>
-            <div class="project__tech">
-              <span class="project__tech-tag">React</span>
-              <span class="project__tech-tag">TypeScript</span>
-              <span class="project__tech-tag">Tailwind CSS</span>
-              <span class="project__tech-tag">LiveKit</span>
-              <span class="project__tech-tag">SFU</span>
-            </div>
-            <p class="project__description">
-              A real-time video conferencing platform serving
-              200+ active users, built on LiveKit's SFU architecture
-              for audio, video and screen sharing with live
-              participant management and chat.
-            </p>
-            <a href="https://github.com/LigerTheTextRovert" class="project__link" target="_blank" rel="noopener">
-              View Source <span class="btn__arrow">→</span>
-            </a>
-          </div>
-          <div class="project__diagram">
-            <pre>
-       ┌──────────┐
-       │  CLIENT  │
-       └────┬─────┘
-            │
-       ┌────▼─────┐   ┌─────────┐
-       │ LIVEKIT  ├──►│  AUDIO  │
-       │  SFU     │   │  /VIDEO │
-       └────┬─────┘   └─────────┘
-            │
-     ┌──────┼───────┐
-     ▼      ▼       ▼
- ┌──────┐┌──────┐┌──────┐
- │CHAT  ││FILES ││SCREEN│
- │ROOM  ││SHARE ││SHARE │
- └──────┘└──────┘└──────┘</pre>
-          </div>
-        </article>
-
-      </div>
-    </section>
-
-    <!-- About -->
-    <section id="about" class="section container">
-      <div class="section__header reveal">
-        <p class="section__label">About</p>
-        <h2 class="section__title">Engineer</h2>
-      </div>
-
-      <div class="about__grid">
-        <div class="about__text reveal">
-          <p>
-            I'm a Computer Engineering student focused on backend
-            engineering and systems.
-          </p>
-          <p>
-            I enjoy working with Go, databases, infrastructure
-            and distributed systems. The parts of software that
-            are invisible to users but keep everything running.
-          </p>
-          <p>
-            Currently studying: database internals, system design,
-            cloud infrastructure, and observability.
-          </p>
-        </div>
-
-        <div class="about__exploring reveal">
-          <p class="about__exploring-label">Currently Exploring</p>
-          <div class="about__topics">
-            <span class="about__topic">Database internals</span>
-            <span class="about__topic">System design</span>
-            <span class="about__topic">Cloud infrastructure</span>
-            <span class="about__topic">Observability</span>
-            <span class="about__topic">Load testing</span>
-            <span class="about__topic">Distributed consensus</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Notes -->
-    <section id="notes" class="section container">
-      <div class="section__header reveal">
-        <p class="section__label">Notes</p>
-        <h2 class="section__title">Engineering Notebook</h2>
-      </div>
-
-      <div class="notes__list reveal">
-        <a href="#" class="notes__item">
-          <span class="notes__date">09.2026</span>
-          <span class="notes__title">What I learned building an API Gateway in Go</span>
-          <span class="notes__arrow">→</span>
-        </a>
-        <a href="#" class="notes__item">
-          <span class="notes__date">09.2026</span>
-          <span class="notes__title">Optimistic locking and backoff with jitter</span>
-          <span class="notes__arrow">→</span>
-        </a>
-        <a href="#" class="notes__item">
-          <span class="notes__date">09.2026</span>
-          <span class="notes__title">Multi-tenancy patterns in PostgreSQL</span>
-          <span class="notes__arrow">→</span>
-        </a>
-        <a href="#" class="notes__item">
-          <span class="notes__date">08.2026</span>
-          <span class="notes__title">Understanding B-tree indexes</span>
-          <span class="notes__arrow">→</span>
-        </a>
-        <a href="#" class="notes__item">
-          <span class="notes__date">08.2026</span>
-          <span class="notes__title">Load testing a backend with k6</span>
-          <span class="notes__arrow">→</span>
-        </a>
-        <a href="#" class="notes__item">
-          <span class="notes__date">07.2026</span>
-          <span class="notes__title">Docker Compose for local development</span>
-          <span class="notes__arrow">→</span>
-        </a>
-        <a href="#" class="notes__item">
-          <span class="notes__date">07.2026</span>
-          <span class="notes__title">Prometheus and Grafana for Go services</span>
-          <span class="notes__arrow">→</span>
-        </a>
-      </div>
-    </section>
-
-    <!-- Footer -->
     <footer class="footer">
-      <div class="footer__inner container">
-        <span class="footer__left">© 2026 Abolfazl Samarghandi</span>
-        <div class="footer__links">
-          <a href="https://github.com/LigerTheTextRovert" class="footer__link" target="_blank" rel="noopener">GitHub</a>
-          <a href="https://t.me/LigerTheTextRovert" class="footer__link" target="_blank" rel="noopener">Telegram</a>
-          <a href="mailto:samarghandi.dev@gmail.com" class="footer__link">Email</a>
-        </div>
+      <div class="wrap footer__inner">
+        <span>© 2026 Abolfazl Samarghandi</span>
+        <span class="footer__colophon">Set in Source Code Pro</span>
+        <a class="link link--quiet" href="#top">Back to top ↑</a>
       </div>
     </footer>
 
