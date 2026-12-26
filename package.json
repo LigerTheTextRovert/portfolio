@@ -6,15 +6,19 @@
   "scripts": {
     "dev": "vite",
     "build": "tsc && vite build",
-    "preview": "vite preview",
-    "notes": "node scripts/build-notes.mjs"
+    "preview": "npm run build && wrangler dev",
+    "notes": "node scripts/build-notes.mjs",
+    "deploy": "npm run build && wrangler deploy"
   },
   "devDependencies": {
+    "@cloudflare/vite-plugin": "^2.0.0",
+    "cf": "^1.4.0",
     "gray-matter": "^4.0.3",
     "marked": "^18.1.1",
     "shiki": "^4.5.0",
     "typescript": "~6.0.2",
-    "vite": "^8.4.4"
+    "vite": "^8.4.4",
+    "wrangler": "^4.177.0"
   },
   "allowScripts": {
     "esbuild@0.21.5": true

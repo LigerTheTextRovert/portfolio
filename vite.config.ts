@@ -1,6 +1,8 @@
 import { defineConfig } from 'vite';
 import { buildNotes } from './scripts/build-notes.mjs';
 
+import { cloudflare } from "@cloudflare/vite-plugin";
+
 const NOTES_MARKER = '<!-- notes-list -->';
 
 function notesPlugin() {
@@ -42,5 +44,5 @@ function notesPlugin() {
 }
 
 export default defineConfig({
-  plugins: [notesPlugin()],
+  plugins: [notesPlugin(), cloudflare()],
 });
