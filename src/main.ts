@@ -1,5 +1,6 @@
 import './style.css';
 import { initAsciiWaves } from './ascii-waves';
+import { initAsciiContact } from './ascii-contact';
 
 const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 const hero = document.querySelector<HTMLElement>('#hero');
@@ -7,6 +8,13 @@ const heroAscii = document.querySelector<HTMLElement>('#hero-ascii');
 
 if (hero && heroAscii) {
   initAsciiWaves(heroAscii, hero, reduceMotion);
+}
+
+const contact = document.querySelector<HTMLElement>('#contact');
+const contactAscii = document.querySelector<HTMLElement>('#contact-ascii');
+
+if (contact && contactAscii) {
+  initAsciiContact(contactAscii, contact, reduceMotion);
 }
 
 const navLinks = Array.from(document.querySelectorAll<HTMLAnchorElement>('[data-nav]'));

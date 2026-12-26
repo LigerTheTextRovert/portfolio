@@ -374,12 +374,31 @@ em {
 
 .section__head {
   display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 1.5rem;
-  padding-bottom: 0.9rem;
-  border-bottom: 1px solid var(--rule-strong);
-  margin-bottom: clamp(1rem, 2.5vh, 1.75rem);
+  align-items: center;
+  gap: 1.15rem;
+  margin-bottom: clamp(1.25rem, 2.8vh, 2rem);
+}
+
+.section__head h2 {
+  font-size: 0.875rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  color: var(--ink);
+  white-space: nowrap;
+}
+
+.section__head::after {
+  content: '';
+  flex: 1;
+  min-width: 1.5rem;
+  height: 1px;
+  background: var(--rule-strong);
+  order: 1;
+}
+
+.section__head > :not(h2) {
+  order: 2;
+  white-space: nowrap;
 }
 
 .projects {
@@ -660,7 +679,46 @@ em {
 }
 
 .contact {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
   border-top: 1px solid var(--rule);
+}
+
+.contact__ascii {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  line-height: 1.18;
+  letter-spacing: 0.04em;
+  white-space: pre;
+  color: var(--wave-slate);
+  pointer-events: none;
+  user-select: none;
+  contain: strict;
+}
+
+.contact__scrim {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background: linear-gradient(
+    90deg,
+    rgba(18, 19, 15, 0.94) 0%,
+    rgba(18, 19, 15, 0.78) 42%,
+    rgba(18, 19, 15, 0.1) 100%
+  );
+}
+
+.contact__wrap {
+  position: relative;
+  z-index: 2;
 }
 
 .contact__title {
@@ -1478,11 +1536,30 @@ em {
 .ddia__part-head {
   display: flex;
   flex-wrap: wrap;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 0.5rem 1.5rem;
-  padding-bottom: 0.75rem;
-  border-bottom: 1px solid var(--rule-strong);
+  align-items: center;
+  gap: 1rem;
+  padding-bottom: 0.25rem;
+}
+
+.ddia__part-head h2 {
+  font-size: 0.875rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  color: var(--ink);
+}
+
+.ddia__part-head::after {
+  content: '';
+  flex: 1;
+  min-width: 1.5rem;
+  height: 1px;
+  background: var(--rule-strong);
+  order: 1;
+}
+
+.ddia__part-head > :not(h2) {
+  order: 2;
+  white-space: nowrap;
 }
 
 .ddia__list {
