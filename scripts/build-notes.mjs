@@ -225,25 +225,97 @@ async function loadNotes() {
   });
 }
 
-function renderMarkdown(source = '') {
+function slugify(value = '') {
+  return String(value)
+    .toLowerCase()
+    .replace(/<[^>]+>/g, '')
+    .replace(/&[a-z0-9#]+;/gi, '')
+    .replace(/[^a-z0-9\u0600-\u06ff\s-]/g, '')
+    .trim()
+    .replace(/\s+/g, '-')
+    .replace(/-+/g, '-');
+}
+
+function renderMarkdownWithToc(source = '') {
   const figures = [];
   const placeholder = (i) => `<!--RAW_FIGURE_BLOCK_${i}-->`;
   const protectedMd = source.replace(/<figure[\s\S]*?<\/figure>/gi, (match) => {
     figures.push(match);
     return placeholder(figures.length - 1);
   });
+
+  const headings = [];
+  const usedIds = new Map();
+  const uniqueId = (raw) => {
+    const base = slugify(raw) || 'section';
+    const count = usedIds.get(base) ?? 0;
+    usedIds.set(base, count + 1);
+    return count === 0 ? base : `${base}-${count}`;
+  };
+
   let html = marked.parse(protectedMd);
+  html = html.replace(/<h([23])>([\s\S]*?)<\/h\1>/g, (match, level, inner) => {
+    const text = inner.replace(/<[^>]+>/g, '').trim();
+    const id = uniqueId(text);
+    headings.push({ level: Number(level), id, text });
+    return `<h${level} id="${id}">${inner}</h${level}>`;
+  });
+
   figures.forEach((fig, i) => {
     html = html.replace(placeholder(i), fig);
   });
-  return html;
+
+  return { html, headings };
+}
+
+function renderToc(headings) {
+  if (!headings || headings.length < 2) return '';
+
+  const nodes = [];
+  let current = null;
+
+  for (const h of headings) {
+    if (h.level === 2) {
+      current = { ...h, children: [] };
+      nodes.push(current);
+    } else if (h.level === 3) {
+      if (!current) {
+        nodes.push({ ...h, children: [] });
+      } else {
+        current.children.push(h);
+      }
+    }
+  }
+
+  const items = nodes
+    .map((node) => {
+      const children =
+        node.children.length > 0
+          ? `<ul class="note__toc-sub">${node.children
+              .map(
+                (child) =>
+                  `<li class="note__toc-item note__toc-item--sub"><a class="note__toc-link" href="#${escapeHtml(child.id)}" data-toc-link>${escapeHtml(child.text)}</a></li>`
+              )
+              .join('')}</ul>`
+          : '';
+      return `<li class="note__toc-item"><a class="note__toc-link" href="#${escapeHtml(node.id)}" data-toc-link>${escapeHtml(node.text)}</a>${children}</li>`;
+    })
+    .join('');
+
+  return `<aside class="note__toc" aria-label="On this page">
+            <p class="label note__toc-title">On this page</p>
+            <nav aria-label="Table of contents">
+              <ul class="note__toc-list">${items}</ul>
+            </nav>
+          </aside>`;
 }
 
 function renderPage(note, lang, template) {
   const available = note.langs;
   const title = note.title[lang] ?? note.slug;
   const summary = note.summary[lang] ?? '';
-  const body = renderMarkdown(note.body[lang] ?? '');
+  const { html: body, headings } = renderMarkdownWithToc(note.body[lang] ?? '');
+  const toc = renderToc(headings);
   const dir = lang === 'fa' ? 'rtl' : 'ltr';
   const dateValue = formatDate(note.date, lang);
   const dateIso = isoDate(note.date);
@@ -298,6 +370,7 @@ function renderPage(note, lang, template) {
     '%%SWITCHER%%': renderSwitcher(note.slug, lang, available),
     '%%SERIES_NAV%%': '',
     '%%SOURCE%%': '',
+    '%%TOC%%': toc,
     '%%BODY%%': body,
   };
 
