@@ -59,18 +59,21 @@
           %%SWITCHER%%
         </div>
 
-        <article class="note" lang="%%LANG%%" dir="%%DIR%%">
-          <header class="note__head" data-reveal>
-            <h1 class="note__title">%%TITLE%%</h1>
-            <p class="note__summary">%%SUMMARY%%</p>
-            %%TAGS%%
-            %%MODE_BADGE%%
-          </header>
+        <div class="note__layout">
+          <article class="note" lang="%%LANG%%" dir="%%DIR%%">
+            <header class="note__head" data-reveal>
+              <h1 class="note__title">%%TITLE%%</h1>
+              <p class="note__summary">%%SUMMARY%%</p>
+              %%TAGS%%
+              %%MODE_BADGE%%
+            </header>
 
-          <div class="prose" data-reveal>
+            <div class="prose" data-reveal>
 %%BODY%%
-          </div>
-        </article>
+            </div>
+          </article>
+          %%TOC%%
+        </div>
         %%SERIES_NAV%%
         %%SOURCE%%
       </div>

@@ -87,3 +87,43 @@ function initCodeCopy(): void {
 }
 
 initCodeCopy();
+
+function initNoteToc(): void {
+  const tocLinks = Array.from(document.querySelectorAll<HTMLAnchorElement>('[data-toc-link]'));
+  if (tocLinks.length === 0 || !('IntersectionObserver' in window)) return;
+
+  const targets = tocLinks
+    .map((link) => {
+      const id = link.getAttribute('href')?.slice(1);
+      const heading = id ? document.getElementById(id) : null;
+      return heading ? { link, heading } : null;
+    })
+    .filter((pair): pair is { link: HTMLAnchorElement; heading: HTMLElement } => pair !== null);
+
+  if (targets.length === 0) return;
+
+  const setActive = (activeId: string) => {
+    targets.forEach(({ link, heading }) => {
+      link.classList.toggle('is-active', heading.id === activeId);
+    });
+  };
+
+  setActive(targets[0].heading.id);
+
+  const observer = new IntersectionObserver(
+    (entries) => {
+      const visible = entries
+        .filter((entry) => entry.isIntersecting)
+        .sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+
+      if (visible.length > 0) {
+        setActive(visible[0].target.id);
+      }
+    },
+    { rootMargin: '-12% 0px -70% 0px', threshold: 0 }
+  );
+
+  targets.forEach(({ heading }) => observer.observe(heading));
+}
+
+initNoteToc();
